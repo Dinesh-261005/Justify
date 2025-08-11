@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚖ Justify - AI Legal Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="logo.jpg" type="image/x-icon">
+</head>
+<body>
+    <div class="animated-bg"></div>
+    <div class="particles" id="particles"></div>
+
+    <div class="container">
+        <header>
+            <h1 class="logo">⚖ Justify</h1>
+            <p class="subtitle">Your AI Legal Assistant powered by Claude Sonnet 4</p>
+        </header>
+
+        <div class="chat-container">
+            <div class="api-status" id="apiStatus">🟢 AI Ready</div>
+            
+            <div class="welcome-message">
+                <h2>Welcome to Justify</h2>
+                <p>Get expert guidance on Indian laws, legal procedures, and Department of Justice matters powered by Claude Sonnet 4 AI</p>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <strong>⚖ Justify:</strong> Namaste! I'm Justify, your AI legal assistant powered by Claude Sonnet 4, specializing in Indian law and Department of Justice matters. I can help you understand legal procedures, constitutional rights, criminal law, civil matters, and more. How may I assist you today?
+                </div>
+            </div>
+
+            <div class="typing-indicator" id="typingIndicator">
+                ⚖ Justify is thinking...
+            </div>
+
+            <div class="input-container">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Ask about Indian laws, legal procedures, rights..." onkeypress="handleKeyPress(event)">
+                <button class="send-btn" id="sendBtn" onclick="sendMessage()">
+                    <span>Send</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <span class="feature-icon">⚖</span>
+                <h3 class="feature-title">AI-Powered Legal Expertise</h3>
+                <p class="feature-description">Advanced AI assistance for Indian Constitution, IPC, CrPC, and civil laws using Claude Sonnet 4</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">🏛</span>
+                <h3 class="feature-title">DoJ Information</h3>
+                <p class="feature-description">Department of Justice procedures, court systems, and legal processes with AI insights</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">📚</span>
+                <h3 class="feature-title">Smart Legal Research</h3>
+                <p class="feature-description">AI-enhanced access to legal precedents, acts, and regulatory information</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
